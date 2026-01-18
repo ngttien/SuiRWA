@@ -1,0 +1,27 @@
+/* src/components/header/Header.css */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  
+  /* Hiệu ứng kính mờ */
+  background: rgba(18, 24, 38, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #F3F4F6;
+  letter-spacing: 0.5px;
+}
+
+.brand-highlight {
+  color: #A78BFA; /* Màu Tím thương hiệu */
+}

@@ -1,0 +1,120 @@
+.vault-card-container {
+  background-color: #121826;
+  border-radius: 20px;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  height: 100%;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  color: #F3F4F6;
+  font-weight: 600;
+  margin: 0;
+}
+
+.info-badge {
+  background: rgba(34, 211, 238, 0.1);
+  color: #22D3EE;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* --- STYLE CHO TABS (MỚI) --- */
+.tab-group {
+  display: flex;
+  background-color: #0B0E14;
+  padding: 4px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: #9CA3AF;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.tab-btn.active {
+  background-color: rgba(34, 211, 238, 0.15); /* Nền Cyan nhạt */
+  color: #22D3EE; /* Chữ Cyan */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.tab-btn:hover:not(.active) {
+  color: #F3F4F6;
+}
+
+/* --- END TABS --- */
+
+.card-desc {
+  color: #9CA3AF;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 32px;
+  min-height: 48px; /* Giữ chiều cao cố định để không bị giật khi đổi tab */
+}
+
+.input-field {
+  width: 100%;
+  background: #0B0E14;
+  border: 1px solid #2D3748;
+  padding: 16px;
+  border-radius: 12px;
+  color: #F3F4F6;
+  font-size: 1.1rem;
+  outline: none;
+  margin-bottom: 24px;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.input-field:focus {
+  border-color: #22D3EE;
+}
+
+.btn-action {
+  width: 100%;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-family: inherit;
+}
+
+.btn-action:hover {
+  opacity: 0.9;
+}
+
+/* Màu nút Nạp (Cyan) */
+.btn-deposit {
+  background-color: #22D3EE;
+  color: #0B0E14;
+}
+
+/* Màu nút Rút (Cam/Vàng) - Mới */
+.btn-withdraw {
+  background-color: #FACC15;
+  color: #0B0E14;
+}
